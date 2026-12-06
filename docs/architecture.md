@@ -260,7 +260,7 @@ The policy behind this is described in
 
 ```mermaid
 flowchart LR
-  REPO["Repository, main"] -->|pages.yml| PAGES["GitHub Pages<br/>nullthrone.github.io/lexvm/"]
+  REPO["Repository, main"] -->|vercel.json| PAGES["Vercel<br/>lexvm.tsprock.dev"]
   REPO -->|release PR merged, release-please.yml + release.yml| REL["GitHub Release"]
   PAGES -->|first visit| SW["Service worker<br/>precaches the build"]
   SW -->|later launches, offline| APP["Installed player"]
@@ -272,7 +272,7 @@ flowchart LR
 `npm run build` produces two deliverables in `apps/web/dist`:
 
 1. **The PWA**, built with Vite with a relative base (`./`), so the same
-   build runs under any path (on GitHub Pages under `/lexvm/`), with a web
+   build runs under any path (on Vercel at the site root), with a web
    app manifest, a hand-written service worker and the compiled content packs
    in `dist/packs/`.
 2. **`lexvm-offline.html`**, a single HTML file with all scripts, styles and
@@ -303,8 +303,9 @@ device and never leave it. On iOS, Safari may evict storage of websites that
 have not been used for a while; installed home-screen apps are exempt, which
 is why the README recommends **Add to Home Screen**.
 
-GitHub Pages hosting and the reasons for the hand-written service worker are
-described in [ADR 0006](adr/0006-offline-first-pwa-on-github-pages.md).
+The reasons for the hand-written service worker are described in
+[ADR 0006](adr/0006-offline-first-pwa-on-github-pages.md), hosting on Vercel in
+[ADR 0014](adr/0014-host-the-player-on-vercel.md).
 
 ## 8. Security model
 

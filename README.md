@@ -7,10 +7,9 @@
 A ScummVM-inspired engine for text adventures.<br/>
 Plays offline on your phone. Written by humans or LLMs, **proven winnable** by machines.
 
-**[▶️ Play now](https://nullthrone.github.io/lexvm/)** · [📥 Offline version](https://nullthrone.github.io/lexvm/lexvm-offline.html) · [📝 Create your own](#-create-your-own-adventure) · [☕ Support](https://ko-fi.com/tsprock)
+**[▶️ Play now](https://lexvm.tsprock.dev/)** · [📥 Offline version](https://lexvm.tsprock.dev/lexvm-offline.html) · [📝 Create your own](#-create-your-own-adventure) · [☕ Support](https://ko-fi.com/tsprock)
 
-[![CI](https://github.com/nullthrone/lexvm/actions/workflows/ci.yml/badge.svg)](https://github.com/nullthrone/lexvm/actions/workflows/ci.yml)
-[![Pages](https://github.com/nullthrone/lexvm/actions/workflows/pages.yml/badge.svg)](https://github.com/nullthrone/lexvm/actions/workflows/pages.yml)
+[![CI](https://github.com/t11z/lexvm/actions/workflows/ci.yml/badge.svg)](https://github.com/t11z/lexvm/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-blue.svg)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/tsprock)
 
@@ -38,7 +37,7 @@ way, type commands in German or English.
 | 🔑 | **The Locked Study**<br/>*A short LexVM demo.* Your uncle has vanished and his study is locked. | 🇬🇧 English | ~7 min | Demo |
 
 Want more? [Write your own](#-create-your-own-adventure) or
-[propose one](https://github.com/nullthrone/lexvm/issues/new?template=content_pack_proposal.yml).
+[propose one](https://github.com/t11z/lexvm/issues/new?template=content_pack_proposal.yml).
 
 ## 📱 Play offline
 
@@ -54,8 +53,8 @@ that it works without a network connection, airplane mode included.
 📥 Or download the **single-file offline version**: one HTML file that contains
 the player and all bundled adventures.
 
-- <https://nullthrone.github.io/lexvm/lexvm-offline.html> (current build), or
-- the `lexvm-offline.html` asset of a [GitHub Release](https://github.com/nullthrone/lexvm/releases).
+- <https://lexvm.tsprock.dev/lexvm-offline.html> (current build), or
+- the `lexvm-offline.html` asset of a [GitHub Release](https://github.com/t11z/lexvm/releases).
 
 Open it in any current browser, from a laptop or a USB stick. It makes no
 network requests. Its saves are stored separately from the installed app. On
@@ -126,7 +125,7 @@ npm run lexvm -- check packs/my-pack
 Requirements: Node.js 22 (see [`.nvmrc`](.nvmrc)) and npm.
 
 ```sh
-git clone https://github.com/nullthrone/lexvm.git
+git clone https://github.com/t11z/lexvm.git
 cd lexvm
 npm ci
 npm run dev                                  # player with hot reload
@@ -210,13 +209,14 @@ rules in the [specification](docs/spec/content-pack.md#16-versioning-of-this-for
 | ⚪ | v0.3 Community Pipeline | Pack proposals that become generation PRs, automated LLM playtests, pack catalog, provenance |
 | ⚪ | v1.0 Stable Format | Frozen `lexvm-pack/1` with a compatibility promise, documentation site, security review |
 
-Progress: [milestones](https://github.com/nullthrone/lexvm/milestones) and
+Progress: [milestones](https://github.com/t11z/lexvm/milestones) and
 [changelog](CHANGELOG.md).
 
 ## 🚀 Deployment
 
-Every push to `main` builds the player and deploys it to GitHub Pages
-([`.github/workflows/pages.yml`](.github/workflows/pages.yml)). Releases come
+Vercel builds every push to `main` and serves the player at
+<https://lexvm.tsprock.dev/> ([`vercel.json`](vercel.json),
+[ADR 0014](docs/adr/0014-host-the-player-on-vercel.md)). Releases come
 from [release-please](.github/workflows/release-please.yml): it keeps a release
 pull request open that bumps the version and the [changelog](CHANGELOG.md)
 from the Conventional Commits on `main`. Merging it creates the `v*` tag and the

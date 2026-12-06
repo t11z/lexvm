@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/nullthrone/lexvm/main/schema/lexvm-pack-1.schema.json",
+  "$id": "https://raw.githubusercontent.com/t11z/lexvm/main/schema/lexvm-pack-1.schema.json",
   "title": "LexVM content pack (lexvm-pack/1)",
   "description": "A LexVM text adventure as declarative data. Normative semantics: docs/spec/content-pack.md. Generated from packages/engine/src/schema.ts by 'lexvm schema'; do not edit by hand.",
   "type": "object",

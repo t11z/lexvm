@@ -20,11 +20,11 @@ Contents:
 ## Ways to contribute
 
 - **Play and report.** Play on your phone or tablet and
-  [open an issue](https://github.com/nullthrone/lexvm/issues/new/choose) for
+  [open an issue](https://github.com/t11z/lexvm/issues/new/choose) for
   bugs, confusing puzzles or typos. A command log or a save file makes any
   bug reproducible, because the engine is deterministic.
 - **Content packs.** Write or generate an adventure. Start with a
-  [content pack proposal](https://github.com/nullthrone/lexvm/issues/new?template=content_pack_proposal.yml),
+  [content pack proposal](https://github.com/t11z/lexvm/issues/new?template=content_pack_proposal.yml),
   then read [Contributing a content pack](#contributing-a-content-pack).
 - **Engine** (`packages/engine`): runtime, parser, compiler, verifier.
 - **Player** (`apps/web`): the PWA, its accessibility and its behaviour on
@@ -38,8 +38,8 @@ Contents:
   issue first, since it touches the format (the `language` field).
 
 Issues labelled
-[`good first issue`](https://github.com/nullthrone/lexvm/labels/good%20first%20issue)
-and [`help wanted`](https://github.com/nullthrone/lexvm/labels/help%20wanted)
+[`good first issue`](https://github.com/t11z/lexvm/labels/good%20first%20issue)
+and [`help wanted`](https://github.com/t11z/lexvm/labels/help%20wanted)
 are a good starting point.
 
 ## Development setup

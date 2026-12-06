@@ -46,7 +46,7 @@ server can validate and complete it:
 ## Adding a pack
 
 1. Propose the idea in a
-   [content pack proposal](https://github.com/nullthrone/lexvm/issues/new?template=content_pack_proposal.yml)
+   [content pack proposal](https://github.com/t11z/lexvm/issues/new?template=content_pack_proposal.yml)
    to get feedback on premise, scope and license early.
 2. Scaffold it: `npm run lexvm -- new <pack-id>`.
 3. Write it by hand following the [authoring guide](../docs/authoring/guide.md),

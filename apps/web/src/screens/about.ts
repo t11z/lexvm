@@ -6,7 +6,7 @@ import { t } from "../i18n.ts";
 import { icon } from "../icons.ts";
 import { OFFLINE_FILE } from "./library.ts";
 
-export const REPO_URL = "https://github.com/nullthrone/lexvm";
+export const REPO_URL = "https://github.com/t11z/lexvm";
 
 function section(title: string, ...content: Array<HTMLElement | null>): HTMLElement {
   return h("section", { class: "prose-section" }, h("h2", { class: "section-title", text: title }), ...content);
@@ -53,7 +53,7 @@ export function createAboutScreen(): Screen {
           "a",
           { class: "link-row", attrs: { href: REPO_URL, rel: "noopener", target: "_blank" } },
           icon("book"),
-          h("span", { text: `${t("about.source")} – github.com/nullthrone/lexvm` }),
+          h("span", { text: `${t("about.source")} – github.com/t11z/lexvm` }),
         ),
       ),
       section(t("about.privacyHeading"), h("p", { text: t("about.privacy") })),

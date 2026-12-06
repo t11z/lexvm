@@ -1,6 +1,6 @@
 /**
  * Content-Security-Policy for the built index.html files, as a meta tag
- * (GitHub Pages cannot send headers, and the single-file build runs from
+ * (the hosting sends no custom headers, and the single-file build runs from
  * file://). Inline code is allowed by its SHA-256 hash only, so the policy is
  * computed from the final HTML, after vite-plugin-singlefile has inlined the
  * bundle:

@@ -2,7 +2,7 @@
 
 The offline-first player for LexVM content packs: a vanilla TypeScript PWA
 (see [ADR 0009](../../docs/adr/0009-vanilla-typescript-ui.md)) built with Vite.
-It is published to GitHub Pages and also ships as one self-contained HTML file.
+It is served by Vercel at <https://lexvm.tsprock.dev/> and also ships as one self-contained HTML file.
 
 ## Scripts
 

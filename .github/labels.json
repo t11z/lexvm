@@ -10,7 +10,7 @@
   { "name": "area: cli", "color": "fbca04", "description": "packages/cli" },
   { "name": "area: pipeline", "color": "fbca04", "description": "LLM generation pipeline and prompt kit" },
   { "name": "area: content", "color": "fbca04", "description": "Content packs" },
-  { "name": "area: infra", "color": "fbca04", "description": "CI, GitHub Pages, repository automation" },
+  { "name": "area: infra", "color": "fbca04", "description": "CI, hosting, repository automation" },
   { "name": "area: community", "color": "fbca04", "description": "Contribution process and governance" },
   { "name": "content-pack", "color": "0e8a16", "description": "Proposal or review of a content pack" },
   { "name": "good first issue", "color": "7057ff", "description": "Good for newcomers" },
