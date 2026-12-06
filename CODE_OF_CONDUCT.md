@@ -62,7 +62,7 @@ Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement by contacting the
 project maintainers privately, using the contact details listed on the
 maintainers' GitHub profiles (currently the repository owner,
-[nullthrone](https://github.com/nullthrone)). Please do not report conduct
+[t11z](https://github.com/t11z)). Please do not report conduct
 issues in public issues or pull requests.
 All complaints will be reviewed and investigated promptly and fairly.
 

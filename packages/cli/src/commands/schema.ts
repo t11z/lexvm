@@ -6,7 +6,7 @@ import { flag, parseArgs, stringOption } from "../args.ts";
 import { color, out } from "../term.ts";
 
 export const SCHEMA_FILE = "schema/lexvm-pack-1.schema.json";
-export const SCHEMA_ID = `https://raw.githubusercontent.com/nullthrone/lexvm/main/${SCHEMA_FILE}`;
+export const SCHEMA_ID = `https://raw.githubusercontent.com/t11z/lexvm/main/${SCHEMA_FILE}`;
 
 export const SCHEMA_HELP = `Usage: lexvm schema [--out <file>]
 

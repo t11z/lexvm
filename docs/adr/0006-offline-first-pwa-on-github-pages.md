@@ -1,6 +1,6 @@
 # 0006. Offline-first PWA on GitHub Pages
 
-- Status: Accepted
+- Status: Accepted; hosting superseded by [0014](0014-host-the-player-on-vercel.md)
 - Date: 2026-10-23
 
 ## Context

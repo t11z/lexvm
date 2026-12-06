@@ -15,7 +15,7 @@ instead of by accident ([ADR 0001](0001-record-architecture-decisions.md)).
 | [0003](0003-packs-are-declarative-data.md) | Content packs are declarative data | Accepted |
 | [0004](0004-yaml-source-json-runtime-zod-schema.md) | YAML source, JSON runtime, zod schema as source of truth | Accepted |
 | [0005](0005-forgiving-policy-verified-by-exploration.md) | Forgiving policy, verified by state-space exploration | Accepted |
-| [0006](0006-offline-first-pwa-on-github-pages.md) | Offline-first PWA on GitHub Pages | Accepted |
+| [0006](0006-offline-first-pwa-on-github-pages.md) | Offline-first PWA on GitHub Pages | Accepted; hosting superseded by 0014 |
 | [0007](0007-llm-pipeline-byo-prompt-kit-and-api-generator.md) | LLM pipeline: bring-your-own prompt kit and API generator | Accepted |
 | [0008](0008-language-policy.md) | Language policy | Accepted |
 | [0009](0009-vanilla-typescript-ui.md) | Vanilla TypeScript UI without a framework | Accepted |
@@ -23,6 +23,7 @@ instead of by accident ([ADR 0001](0001-record-architecture-decisions.md)).
 | [0011](0011-text-first-optional-svg-vignettes.md) | Text first, optional SVG vignettes later | Accepted |
 | [0012](0012-narrative-pacing.md) | Narrative pacing: calibrate play time by reading share, write story before data | Accepted |
 | [0013](0013-names-the-player-knows.md) | Names the player knows: object names are text with variants | Accepted |
+| [0014](0014-host-the-player-on-vercel.md) | Host the player on Vercel | Accepted |
 
 ## When to write an ADR
 

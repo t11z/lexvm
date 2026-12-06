@@ -81,7 +81,7 @@ body:
     attributes:
       label: How do you run LexVM?
       options:
-        - Web app in the browser (nullthrone.github.io/lexvm)
+        - Web app in the browser (lexvm.tsprock.dev)
         - Installed app (Add to Home Screen / Install app)
         - Single-file offline version (lexvm-offline.html)
         - CLI (lexvm play, check, ...)

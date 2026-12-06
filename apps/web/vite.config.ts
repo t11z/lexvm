@@ -1,6 +1,6 @@
 /**
  * Two builds from one config:
- * - default:            dist/ — the PWA for GitHub Pages (service worker, manifest, fetched packs).
+ * - default:            dist/ — the PWA served by Vercel (service worker, manifest, fetched packs).
  * - --mode singlefile:  dist-offline/index.html — one self-contained HTML file with JS, CSS and the
  *                       built-in packs inlined, no service worker; copied to dist/lexvm-offline.html.
  *

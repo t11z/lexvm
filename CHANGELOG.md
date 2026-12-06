@@ -140,4 +140,4 @@ From the pre-release code review, security review and playtests:
 - Content-Security-Policy with Trusted Types in both builds, verified by the
   end-to-end tests; pack text is made safe for terminals in the CLI.
 
-[Unreleased]: https://github.com/nullthrone/lexvm/commits/main
+[Unreleased]: https://github.com/t11z/lexvm/commits/main
