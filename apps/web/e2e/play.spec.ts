@@ -162,6 +162,28 @@ test("the menu offers waiting", async ({ page }) => {
   await expect(sheet(page).getByRole("button", { name: "Wait" })).toBeDisabled();
 });
 
+for (const { locale, start, labels } of [
+  { locale: "en-US", start: "New game", labels: ["Inventory", "Notebook", "Hint", "Keyboard", "Undo"] },
+  { locale: "de-DE", start: "Neues Spiel", labels: ["Inventar", "Notizbuch", "Hinweis", "Tastatur", "Rückgängig"] },
+]) {
+  test.describe(`toolbar at 320 CSS px (${locale})`, () => {
+    test.use({ locale, viewport: { width: 320, height: 568 } });
+
+    test("shows all five labels in full", async ({ page }) => {
+      await packCard(page).getByRole("button", { name: start }).tap();
+      const visible = page.locator(".toolbar .tool__label:visible");
+      await expect(visible).toHaveText(labels);
+      // The label can ellipsize even when the button and the page fit.
+      const clipped = await visible.evaluateAll((nodes) =>
+        nodes
+          .filter((label) => label.scrollWidth > Math.min(label.clientWidth, label.closest("button")!.clientWidth))
+          .map((label) => label.textContent),
+      );
+      expect(clipped).toEqual([]);
+    });
+  });
+}
+
 test("undo takes back the last move", async ({ page }) => {
   await startNewGame(page);
   await go(page, /west/i);
