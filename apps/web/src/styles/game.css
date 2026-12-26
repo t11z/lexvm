@@ -439,6 +439,14 @@
   white-space: nowrap;
 }
 
+/* Fit all five labels, including "Rückgängig", at 320px without shrinking the buttons. */
+@media (max-width: 22rem) {
+  .tool__label {
+    font-size: 0.625rem;
+    letter-spacing: normal;
+  }
+}
+
 .tool__badge {
   position: absolute;
   top: 0.25rem;
